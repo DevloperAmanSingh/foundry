@@ -1,0 +1,5 @@
+ALTER TABLE projects ADD COLUMN IF NOT EXISTS dockerfile_path TEXT DEFAULT './Dockerfile';
+ALTER TABLE projects ADD COLUMN IF NOT EXISTS build_context TEXT DEFAULT '.';
+ALTER TABLE projects ADD COLUMN IF NOT EXISTS docker_command TEXT;
+ALTER TABLE projects ADD COLUMN IF NOT EXISTS pre_deploy_command TEXT;
+ALTER TABLE projects ADD COLUMN IF NOT EXISTS auto_deploy BOOLEAN DEFAULT TRUE;
